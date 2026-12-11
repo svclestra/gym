@@ -1,0 +1,18 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+android {
+    namespace 'rs.greencloud.teretana'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'rs.greencloud.teretana'
+        minSdk 26
+        targetSdk 34
+        versionCode 2
+        versionName '2.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
